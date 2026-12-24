@@ -1,0 +1,5 @@
+alu_check
+alu_tb
+build/
+*.vvp
+*.vcd
