@@ -1,0 +1,26 @@
+
+3. Printing statistics.
+
+=== alu ===
+
+   Number of wires:               1253
+   Number of wire bits:           1411
+   Number of public wires:           8
+   Number of public wire bits:     166
+   Number of ports:                  6
+   Number of port bits:            102
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1279
+     $_ANDNOT_                     478
+     $_AND_                         25
+     $_MUX_                        312
+     $_NAND_                        64
+     $_NOR_                         56
+     $_NOT_                         32
+     $_ORNOT_                       32
+     $_OR_                         154
+     $_XNOR_                        33
+     $_XOR_                         93
+
