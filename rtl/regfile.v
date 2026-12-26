@@ -1,3 +1,4 @@
+// 32x32 register file. Testbench: tb/regfile_tb.v
 //structure of 1 register bank that holds 32 bits of data we need 32 of these
 module reg32_1(input [31 : 0] in,
                input en, clk, dec,
