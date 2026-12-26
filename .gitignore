@@ -3,3 +3,4 @@ alu_tb
 build/
 *.vvp
 *.vcd
+regfile_tb
